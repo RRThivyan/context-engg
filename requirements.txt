@@ -1,0 +1,14 @@
+# AI & LLM Connectivity
+openai>=1.0.0
+python-dotenv
+
+# Embeddings & Vector Operations
+sentence-transformers
+numpy
+
+# Clustering & Math (for RAPTOR)
+scikit-learn
+pandas
+
+# Execution
+asyncio
